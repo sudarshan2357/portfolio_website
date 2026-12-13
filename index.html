@@ -354,7 +354,7 @@ function draw(){
 }
 draw();
 fetch('https://api.github.com/users/sudarshan2357/repos?per_page=100&sort=pushed').then(r=>r.ok?r.json():Promise.reject()).then(list=>{
- repos=list.filter(r=>!r.fork&&!r.name.startsWith('skills-')&&r.name!=='sudarshan2357'&&!r.name.endsWith('.github.io')&&!['metadigix','meritly'].includes(r.name)).map(r=>({...r,description:known[r.name]?.[1]||r.description,language:r.language||known[r.name]?.[0]}));
+ repos=list.filter(r=>!r.fork&&!r.name.startsWith('skills-')&&r.name!=='sudarshan2357'&&!r.name.endsWith('.github.io')&&!['metadigix','meritly','portfolio_website'].includes(r.name)).map(r=>({...r,description:known[r.name]?.[1]||r.description,language:r.language||known[r.name]?.[0]}));
  $('#repoStatus').textContent='Public repositories, loaded live from GitHub and ordered by latest push.';draw();
 }).catch(()=>{$('#repoStatus').textContent='Public repositories (saved list; live GitHub data is unavailable right now).'});
 
