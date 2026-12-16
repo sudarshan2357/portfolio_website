@@ -1,2 +1,2 @@
-# Sudarshan Singh
-Source of my personal website: one static page (`index.html`) with local fonts and images. No build step.
+# Sudarshan Singh, personal website
+React + Vite + Motion. `npm install`, `npm run dev`, `npm run build`. Deployed on Vercel from `main`.
